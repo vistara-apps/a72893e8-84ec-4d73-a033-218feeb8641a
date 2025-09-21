@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: hsl(240, 80%, 60%);
+  --accent: hsl(180, 70%, 50%);
+  --bg: hsl(230, 30%, 15%);
+  --surface: hsl(230, 30%, 20%);
+  --text: hsl(230, 10%, 90%);
+  --neutral: hsl(230, 10%, 50%);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-bg text-text;
+  }
+}
+
