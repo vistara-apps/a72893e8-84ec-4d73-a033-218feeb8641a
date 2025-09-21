@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: hsl(230, 30%, 15%);
+    --foreground: hsl(230, 10%, 90%);
+    --card: hsl(230, 30%, 20%);
+    --card-foreground: hsl(230, 10%, 90%);
+    --popover: hsl(230, 30%, 20%);
+    --popover-foreground: hsl(230, 10%, 90%);
+    --primary: hsl(240, 80%, 60%);
+    --primary-foreground: hsl(230, 10%, 90%);
+    --secondary: hsl(230, 10%, 50%);
+    --secondary-foreground: hsl(230, 10%, 90%);
+    --muted: hsl(230, 10%, 50%);
+    --muted-foreground: hsl(230, 10%, 50%);
+    --accent: hsl(180, 70%, 50%);
+    --accent-foreground: hsl(230, 10%, 90%);
+    --destructive: hsl(0, 62.8%, 30.6%);
+    --destructive-foreground: hsl(230, 10%, 90%);
+    --border: hsl(230, 10%, 50%);
+    --input: hsl(230, 10%, 50%);
+    --ring: hsl(240, 80%, 60%);
+    --radius: 10px;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@layer components {
+  .app-shell {
+    @apply min-h-screen bg-background;
+  }
+
+  .card {
+    @apply rounded-lg border bg-card text-card-foreground shadow-sm;
+  }
+
+  .card-interactive {
+    @apply rounded-lg border bg-card text-card-foreground shadow-sm hover:shadow-md transition-shadow cursor-pointer;
+  }
+
+  .button-primary {
+    @apply inline-flex items-center justify-center rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 bg-primary text-primary-foreground hover:bg-primary/90 h-10 px-4 py-2;
+  }
+
+  .button-secondary {
+    @apply inline-flex items-center justify-center rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 border border-input bg-background hover:bg-accent hover:text-accent-foreground h-10 px-4 py-2;
+  }
+
+  .button-outline {
+    @apply inline-flex items-center justify-center rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 border border-input bg-background hover:bg-accent hover:text-accent-foreground h-10 px-4 py-2;
+  }
+
+  .button-ghost {
+    @apply inline-flex items-center justify-center rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 hover:bg-accent hover:text-accent-foreground h-10 px-4 py-2;
+  }
+
+  .pet-profile-compact {
+    @apply flex items-center space-x-3 p-3 rounded-lg border bg-card;
+  }
+
+  .pet-profile-detailed {
+    @apply p-6 rounded-lg border bg-card space-y-4;
+  }
+
+  .challenge-card-active {
+    @apply p-4 rounded-lg border-2 border-primary bg-card;
+  }
+
+  .challenge-card-completed {
+    @apply p-4 rounded-lg border border-muted bg-muted/50;
+  }
+}
+
